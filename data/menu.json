@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "name": "Phở Bò Tái Lăn",
+    "price": 50000,
+    "category": "món nước",
+    "tags": [
+      "bò",
+      "nóng",
+      "ăn sáng",
+      "no lâu"
+    ],
+    "image": "/static/images/quan-pho-da-nang.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Bún Chả Hà Nội",
+    "price": 45000,
+    "category": "món nước",
+    "tags": [
+      "thịt nướng",
+      "ăn trưa"
+    ],
+    "image": "/static/images/quan-pho-da-nang.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Cơm Gà Hội An",
+    "price": 55000,
+    "category": "cơm",
+    "tags": [
+      "gà",
+      "ăn trưa",
+      "ăn tối"
+    ],
+    "image": "/static/images/quan-pho-da-nang.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Cơm Tấm Sườn",
+    "price": 60000,
+    "category": "cơm",
+    "tags": [
+      "sườn",
+      "no lâu",
+      "ăn trưa"
+    ],
+    "image": "/static/images/quan-pho-da-nang.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Bún Riêu Chay",
+    "price": 40000,
+    "category": "món chay",
+    "tags": [
+      "chay",
+      "nhẹ bụng"
+    ],
+    "image": "/static/images/quan-pho-da-nang.jpg"
+  }
+]

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bếp Việt Store</title>
+    <link rel="stylesheet" href="/static/Shop/index.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>🛍 Bếp Việt Official Store</h1>
+    <input type="text" id="search" placeholder="Tìm món ăn...">
+</header>
+
+<div class="container" id="product-list">
+</div>
+<!-- Chat Button -->
+<div id="chat-toggle" onclick="toggleChat()">💬</div>
+
+<!-- Chatbox iframe -->
+<div id="chat-wrapper">
+    <iframe src="/chatbox"></iframe>
+</div>
+
+<script>
+async function loadProducts() {
+    const res = await fetch("/menu");
+    const products = await res.json();
+
+    const container = document.getElementById("product-list");
+
+    products.forEach(item => {
+        container.innerHTML += `
+            <div class="card">
+                <img src="${item.image}" />
+                <h3>${item.name}</h3>
+                <p>${item.price} VNĐ</p>
+                <button>🛒 Thêm vào giỏ</button>
+            </div>
+        `;
+    });
+}
+function addToCart(name) {
+    alert("Đã thêm " + name + " vào giỏ hàng!");
+}
+
+function toggleChat() {
+    const chat = document.getElementById("chat-wrapper");
+    chat.classList.toggle("active");
+}
+
+loadProducts();
+</script>
+
+</body>
+</html>

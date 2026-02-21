@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  ai-service:
+    image: ai-food-service
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+
+  web-api:
+    build: ./FoodWebApi
+    ports:
+      - "5000:80"
+    depends_on:
+      - ai-service
